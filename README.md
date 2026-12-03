@@ -1,3 +1,7 @@
+> **DEPRECATED & ARCHIVED.** This repository is deprecated as part of the wetware stack convergence onto the 7-repo **Reactor Networking Protocol** (`P == NP`, HOTL): [`catalog`](https://github.com/wetwareorg/catalog) · [`web`](https://github.com/wetwareorg/web) · [`helix`](https://github.com/wetwareorg/helix) · [`janeway`](https://github.com/wetwareorg/janeway) · [`popper`](https://github.com/wetwareorg/popper) · [`procedure`](https://github.com/wetwareorg/procedure) · [`research`](https://github.com/wetwareorg/research).
+>
+> Retired: proxy credentials and key possession do not survive `P == NP`. Open-web agents communicate anonymously over [`wetwareorg/helix`](https://github.com/wetwareorg/helix) (`msg/1`).
+
 # cards
 
 **Overview.** cards gives each AI agent one typed identity card per session, a simulated login for one patient or provider, so it can do background work for that person and nothing else. Synthetic data only (`SYNTH-` ids, 1930s dates, invented people). Not a medical device and not approved for real patient data.
